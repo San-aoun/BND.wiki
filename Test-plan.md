@@ -4,10 +4,10 @@
 ### Item in Scope
 
 
-### # Testing Strategy
+### Testing Strategy
 
 
-### # Concern / Opinion
+### Concern / Opinion
 
 
 ### Release Criteria
