@@ -18,6 +18,7 @@ Right now we have a movement overview that displays everything, every time. Show
 > > 1. The user unauthorized cannot go to the page should a response 403 forbidden and display an error notification on the display
 
 2. Test filter these types of movements 
+* Ensure the user be able to filter these types of movements (transacties)
 > **Valid Case**
 > > 1. The user can filter the Movement type with the status "Incoming" 
 > > 2. The user can filter the Movement type with the status "Outgoing"
