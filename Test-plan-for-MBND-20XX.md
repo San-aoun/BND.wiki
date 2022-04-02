@@ -9,7 +9,10 @@ Right now we have a movement overview that displays everything, every time. Show
 * Web browsers
 
 ### Testing Strategy
+1. Test with Authorize user
+* Ensure the user have "SavingsRetirment products" in MyBND
 
+2. Test filter these types of movements 
 
 ### Concern / Opinion
 
