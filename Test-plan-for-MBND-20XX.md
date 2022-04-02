@@ -23,19 +23,17 @@ Right now we have a movement overview that displays everything, every time. Show
 > > 1. The user can filter the Movement type with the status "Incoming" 
 > > 2. The user can filter the Movement type with the status "Outgoing"
 > > 3. The user can filter the Movement type with the status "FiscalTransfer"
-> > 4. The user can filter the Movement type with the status "Interest" in case get detail from 3-Party and check to map correctly details
-> > 5. The user can filter the Movement type with the status "Fee" in case get detail from 3-Party and check to map correctly details
-> > 6. The user can filter the Movement type with the status "Tax" in case get detail from 3-Party and check to map correctly details
+> > 4. If the user receives details from a third party, the user can filter the Movement type with the status "Tax","Fee","Interest" and double-check that the details are correctly mapped.
 
 > **Invalid Case**
-> > 1. The user can filter the Movement type while status "Interest", "Fee", "Tax" No response from 3-party the status should not show on screen
+> > 1. The user can filter the Movement type while the status "Interest", "Fee", or "Tax" is selected. If there is no response from the third party, the status should not be displayed on the screen and show HTTP response Error.
 
 3. Test filter these types of movements details
-* Ensure data details are correct (pageNumber, pageSize, account, movementType, amount, accountFrom, accountTo)
+* Ensure that all of the data is correct. (pageNumber, pageSize, account, movementType, amount, accountFrom, accountTo)
 
 4. Test sync Data from 3-party
-* Ensure data sync updated and get information correcly
+* Ensure that data sync is kept up to date and that information is received correctly.
 
 ### Concern / Opinion
-- Sync data to 3-party are real-time or not and how long to wait to update the data
-- How to sync data detail from 3-party
+- Is it possible to sync data to a third party in real-time, and how long does it take to update the data?
+- How to Sync Data Detail from 3-party
