@@ -26,7 +26,7 @@ Right now we have a movement overview that displays everything, every time. Show
 > > 4. If the user receives details from a third party, the user can filter the Movement type with the status "Tax","Fee","Interest" and double-check that the details are correctly mapped.
 
 > **Invalid Case**
-> > 1. The user can filter the Movement type while the status "Interest", "Fee", or "Tax" is selected. If there is no response from the third party, the status should not be displayed on the screen
+> > 1. The user can filter the Movement type while the status "Interest", "Fee", or "Tax" is selected. If there is no response from the third party, the status should not be displayed on the screen.
 
 3. Test filter these types of movements details
 * Ensure that all of the data is correct. (pageNumber, pageSize, account, movementType, amount, accountFrom, accountTo)
@@ -36,4 +36,4 @@ Right now we have a movement overview that displays everything, every time. Show
 
 ### Concern / Opinion
 - Is it possible to sync data to a third party in real-time, and how long does it take to update the data?
-- How to Sync Data Detail from 3-party
+- How to Sync Data Detail from 3-party.
