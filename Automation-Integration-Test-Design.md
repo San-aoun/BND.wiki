@@ -1,7 +1,7 @@
 ### Introduction
 I plan to integrate automated tests by using Specflow with start in-memory by WebApplicationFactory
 
-***The reasons why need to create integration test by starting in-memory.
+### The reasons why need to create integration test by starting in-memory.
 * Team or developer who implements the new function can run test on their local and make sure doesn't have a defect with a Test case.
 * Faster to detect issues without wait QA to execute test.
 
