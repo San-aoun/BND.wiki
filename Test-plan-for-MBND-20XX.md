@@ -10,14 +10,21 @@ Right now we have a movement overview that displays everything, every time. Show
 
 ### Testing Strategy
 1. Test with Authorize user
-* Ensure the user have "SavingsRetirment products" in MyBND
+* Ensure the user have product type "SavingsRetirment products" in MyBND
 > **Valid Case**
 > > 1. The user Authorized can open and go to the page "SavingsRetirment products" in MyBND
 
 > **Invalid Case**
-> > 1. The user unauthorized cannot go to the page should a response 403 and display an error notification on the display
+> > 1. The user unauthorized cannot go to the page should a response 403 forbidden and display an error notification on the display
 
 2. Test filter these types of movements 
+> **Valid Case**
+> > 1. The user can filter the Movement type with the status "Incoming" 
+> > 2. The user can filter the Movement type with the status "Outgoing"
+> > 3. The user can filter the Movement type with the status "FiscalTransfer"
+> > 4. The user can filter the Movement type with the status "Interest" in case get detail from 3-Party and check to map correctly details
+> > 5. The user can filter the Movement type with the status "Fee" in case get detail from 3-Party and check to map correctly details
+> > 6. The user can filter the Movement type with the status "Tax" in case get detail from 3-Party and check to map correctly details
 
 ### Concern / Opinion
 
