@@ -18,7 +18,7 @@ Right now we have a movement overview that displays everything, every time. Show
 > > 1. The user unauthorized cannot go to the page should a response 403 forbidden and display an error notification on the display
 
 2. Test filter these types of movements 
-* Ensure the user be able to filter these types of movements (transacties)
+* Ensure the user is able to filter these types of movements (transactions)
 > **Valid Case**
 > > 1. The user can filter the Movement type with the status "Incoming" 
 > > 2. The user can filter the Movement type with the status "Outgoing"
@@ -27,7 +27,15 @@ Right now we have a movement overview that displays everything, every time. Show
 > > 5. The user can filter the Movement type with the status "Fee" in case get detail from 3-Party and check to map correctly details
 > > 6. The user can filter the Movement type with the status "Tax" in case get detail from 3-Party and check to map correctly details
 
+> **Invalid Case**
+> > 1. The user can filter the Movement type while status "Interest", "Fee", "Tax" No response from 3-party the status should not show on screen
+
+3. Test filter these types of movements details
+* Ensure data details are correct (pageNumber, pageSize, account, movementType, amount, accountFrom, accountTo)
+
+4. Test sync Data from 3-party
+* Ensure data sync updated and get information correcly
+
 ### Concern / Opinion
-
-
-### Release Criteria
+- Sync data to 3-party are real-time or not and how long to wait to update the data
+- How to sync data detail from 3-party
